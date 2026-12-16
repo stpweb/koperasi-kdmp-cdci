@@ -1,0 +1,1146 @@
+{
+ "koperasi": {
+  "nama": "Koperasi Desa Merah Putih Sukamaju",
+  "badan_hukum": "AHU-0000000.AH.01.29.TAHUN 2025",
+  "nib": "[NIB]",
+  "npwp": "[NPWP]",
+  "alamat": "Jl. Raya Sukamaju No. 1",
+  "desa": "Sukamaju",
+  "kecamatan": "[Kecamatan]",
+  "kabupaten": "[Kabupaten]",
+  "provinsi": "[Provinsi]",
+  "jenis": "Koperasi Desa/Kelurahan Merah Putih (primer)",
+  "tahun_buku": 2026
+ },
+ "_petunjuk": "Contoh fiktif. Ganti semua data. Angka saldo_awal mengikuti saldo normal (aset positif debit, liabilitas/ekuitas positif kredit). Total aset neto harus sama dengan liabilitas+ekuitas.",
+ "saldo_awal": {
+  "1101": 15000000,
+  "1102": 45000000,
+  "1108": 20000000,
+  "1305": 10000000,
+  "1309": 2000000,
+  "2101": 8000000,
+  "2102": 5000000,
+  "3101": 1000000,
+  "3102": 6000000,
+  "3104": 60000000,
+  "3201": 3000000,
+  "3301": 5000000
+ },
+ "anggota": [
+  {
+   "id": "A001",
+   "nama": "Sumarni",
+   "simpanan_pokok_awal": 100000,
+   "simpanan_wajib_awal": 600000,
+   "simpanan_sukarela_awal": 500000
+  },
+  {
+   "id": "A002",
+   "nama": "Bambang Riyadi",
+   "simpanan_pokok_awal": 100000,
+   "simpanan_wajib_awal": 600000,
+   "simpanan_sukarela_awal": 500000
+  },
+  {
+   "id": "A003",
+   "nama": "Siti Aminah",
+   "simpanan_pokok_awal": 100000,
+   "simpanan_wajib_awal": 600000,
+   "simpanan_sukarela_awal": 500000
+  },
+  {
+   "id": "A004",
+   "nama": "Joko Susilo",
+   "simpanan_pokok_awal": 100000,
+   "simpanan_wajib_awal": 600000,
+   "simpanan_sukarela_awal": 500000
+  },
+  {
+   "id": "A005",
+   "nama": "Endang Lestari",
+   "simpanan_pokok_awal": 100000,
+   "simpanan_wajib_awal": 600000,
+   "simpanan_sukarela_awal": 500000
+  },
+  {
+   "id": "A006",
+   "nama": "Wahyu Hidayat",
+   "simpanan_pokok_awal": 100000,
+   "simpanan_wajib_awal": 600000,
+   "simpanan_sukarela_awal": 500000
+  },
+  {
+   "id": "A007",
+   "nama": "Sri Wahyuni",
+   "simpanan_pokok_awal": 100000,
+   "simpanan_wajib_awal": 600000,
+   "simpanan_sukarela_awal": 500000
+  },
+  {
+   "id": "A008",
+   "nama": "Agus Santoso",
+   "simpanan_pokok_awal": 100000,
+   "simpanan_wajib_awal": 600000,
+   "simpanan_sukarela_awal": 500000
+  },
+  {
+   "id": "A009",
+   "nama": "Rina Kartika",
+   "simpanan_pokok_awal": 100000,
+   "simpanan_wajib_awal": 600000,
+   "simpanan_sukarela_awal": 500000
+  },
+  {
+   "id": "A010",
+   "nama": "Darmaji",
+   "simpanan_pokok_awal": 100000,
+   "simpanan_wajib_awal": 600000,
+   "simpanan_sukarela_awal": 500000
+  },
+  {
+   "id": "A011",
+   "nama": "Yuli Astuti"
+  },
+  {
+   "id": "A012",
+   "nama": "Teguh Prasetyo"
+  }
+ ],
+ "pembagian_shu": {
+  "cadangan": 40,
+  "jasa_modal": 20,
+  "jasa_usaha": 20,
+  "pengurus_pengawas": 5,
+  "karyawan": 5,
+  "pendidikan": 5,
+  "sosial": 5
+ },
+ "pajak": {
+  "skema": "final_0_5"
+ },
+ "pinjaman_bermasalah": 0,
+ "transaksi": [
+  {
+   "tanggal": "2026-02-20",
+   "jenis": "bagi_shu_tahun_lalu",
+   "uraian": "Pembagian SHU 2025 sesuai keputusan RAT 20 Februari 2026",
+   "cadangan": 2000000,
+   "anggota": 1500000,
+   "pengurus": 500000,
+   "karyawan": 250000,
+   "pendidikan": 500000,
+   "sosial": 250000
+  },
+  {
+   "tanggal": "2026-03-02",
+   "jenis": "bayar_dana_shu",
+   "akun": "2107",
+   "jumlah": 1500000
+  },
+  {
+   "tanggal": "2026-01-10",
+   "jenis": "simpanan_pokok",
+   "anggota_id": "A011",
+   "jumlah": 100000
+  },
+  {
+   "tanggal": "2026-01-12",
+   "jenis": "simpanan_pokok",
+   "anggota_id": "A012",
+   "jumlah": 100000
+  },
+  {
+   "tanggal": "2026-12-20",
+   "jenis": "simpanan_wajib",
+   "anggota_id": "A001",
+   "jumlah": 600000,
+   "uraian": "Rekap simpanan wajib 2026 Sumarni"
+  },
+  {
+   "tanggal": "2026-12-20",
+   "jenis": "simpanan_wajib",
+   "anggota_id": "A002",
+   "jumlah": 600000,
+   "uraian": "Rekap simpanan wajib 2026 Bambang Riyadi"
+  },
+  {
+   "tanggal": "2026-12-20",
+   "jenis": "simpanan_wajib",
+   "anggota_id": "A003",
+   "jumlah": 600000,
+   "uraian": "Rekap simpanan wajib 2026 Siti Aminah"
+  },
+  {
+   "tanggal": "2026-12-20",
+   "jenis": "simpanan_wajib",
+   "anggota_id": "A004",
+   "jumlah": 600000,
+   "uraian": "Rekap simpanan wajib 2026 Joko Susilo"
+  },
+  {
+   "tanggal": "2026-12-20",
+   "jenis": "simpanan_wajib",
+   "anggota_id": "A005",
+   "jumlah": 600000,
+   "uraian": "Rekap simpanan wajib 2026 Endang Lestari"
+  },
+  {
+   "tanggal": "2026-12-20",
+   "jenis": "simpanan_wajib",
+   "anggota_id": "A006",
+   "jumlah": 600000,
+   "uraian": "Rekap simpanan wajib 2026 Wahyu Hidayat"
+  },
+  {
+   "tanggal": "2026-12-20",
+   "jenis": "simpanan_wajib",
+   "anggota_id": "A007",
+   "jumlah": 600000,
+   "uraian": "Rekap simpanan wajib 2026 Sri Wahyuni"
+  },
+  {
+   "tanggal": "2026-12-20",
+   "jenis": "simpanan_wajib",
+   "anggota_id": "A008",
+   "jumlah": 600000,
+   "uraian": "Rekap simpanan wajib 2026 Agus Santoso"
+  },
+  {
+   "tanggal": "2026-12-20",
+   "jenis": "simpanan_wajib",
+   "anggota_id": "A009",
+   "jumlah": 600000,
+   "uraian": "Rekap simpanan wajib 2026 Rina Kartika"
+  },
+  {
+   "tanggal": "2026-12-20",
+   "jenis": "simpanan_wajib",
+   "anggota_id": "A010",
+   "jumlah": 600000,
+   "uraian": "Rekap simpanan wajib 2026 Darmaji"
+  },
+  {
+   "tanggal": "2026-12-20",
+   "jenis": "simpanan_wajib",
+   "anggota_id": "A011",
+   "jumlah": 550000,
+   "uraian": "Rekap simpanan wajib 2026 Yuli Astuti"
+  },
+  {
+   "tanggal": "2026-12-20",
+   "jenis": "simpanan_wajib",
+   "anggota_id": "A012",
+   "jumlah": 550000,
+   "uraian": "Rekap simpanan wajib 2026 Teguh Prasetyo"
+  },
+  {
+   "tanggal": "2026-01-15",
+   "jenis": "pinjaman_lpdb_diterima",
+   "jumlah": 50000000,
+   "uraian": "Pencairan dana bergulir LPDB Koperasi (Permenkop 9/2025)"
+  },
+  {
+   "tanggal": "2026-01-20",
+   "jenis": "tarik_bank",
+   "jumlah": 40000000
+  },
+  {
+   "tanggal": "2026-01-25",
+   "jenis": "hibah_diterima",
+   "jumlah": 12000000,
+   "perlakuan": "ekuitas",
+   "bentuk": "aset",
+   "akun_aset": "1304",
+   "uraian": "Hibah freezer dari Pemerintah Kabupaten"
+  },
+  {
+   "tanggal": "2026-02-01",
+   "jenis": "beli_aset_tetap",
+   "akun": "1304",
+   "jumlah": 15000000,
+   "uraian": "Pembelian chest freezer dan timbangan digital"
+  },
+  {
+   "tanggal": "2026-02-05",
+   "jenis": "pembelian_persediaan",
+   "unit": "sembako",
+   "jumlah": 60000000,
+   "cara": "kredit",
+   "uraian": "Pembelian sembako dari Agrinas/BULOG"
+  },
+  {
+   "tanggal": "2026-05-05",
+   "jenis": "pembelian_persediaan",
+   "unit": "sembako",
+   "jumlah": 55000000,
+   "cara": "tunai",
+   "uraian": "Pembelian sembako dari Agrinas/BULOG"
+  },
+  {
+   "tanggal": "2026-08-05",
+   "jenis": "pembelian_persediaan",
+   "unit": "sembako",
+   "jumlah": 58000000,
+   "cara": "kredit",
+   "uraian": "Pembelian sembako dari Agrinas/BULOG"
+  },
+  {
+   "tanggal": "2026-11-05",
+   "jenis": "pembelian_persediaan",
+   "unit": "sembako",
+   "jumlah": 62000000,
+   "cara": "tunai",
+   "uraian": "Pembelian sembako dari Agrinas/BULOG"
+  },
+  {
+   "tanggal": "2026-03-10",
+   "jenis": "bayar_utang_usaha",
+   "jumlah": 60000000,
+   "via": "bank"
+  },
+  {
+   "tanggal": "2026-09-10",
+   "jenis": "bayar_utang_usaha",
+   "jumlah": 58000000,
+   "via": "bank"
+  },
+  {
+   "tanggal": "2026-03-01",
+   "jenis": "pembelian_persediaan",
+   "unit": "obat",
+   "jumlah": 8000000,
+   "cara": "tunai",
+   "uraian": "Pembelian obat bebas dan bebas terbatas"
+  },
+  {
+   "tanggal": "2026-04-01",
+   "jenis": "pembelian_persediaan",
+   "unit": "saprodi",
+   "jumlah": 30000000,
+   "cara": "tunai",
+   "via": "bank",
+   "uraian": "Penebusan pupuk bersubsidi dan LPG 3 kg"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2400000,
+   "hpp": 1968000,
+   "anggota_id": "A001",
+   "uraian": "Penjualan sembako ke anggota Sumarni (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2550000,
+   "hpp": 2091000,
+   "anggota_id": "A002",
+   "uraian": "Penjualan sembako ke anggota Bambang Riyadi (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2700000,
+   "hpp": 2214000,
+   "anggota_id": "A003",
+   "uraian": "Penjualan sembako ke anggota Siti Aminah (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2850000,
+   "hpp": 2337000,
+   "anggota_id": "A004",
+   "uraian": "Penjualan sembako ke anggota Joko Susilo (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3000000,
+   "hpp": 2460000,
+   "anggota_id": "A005",
+   "uraian": "Penjualan sembako ke anggota Endang Lestari (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3150000,
+   "hpp": 2583000,
+   "anggota_id": "A006",
+   "uraian": "Penjualan sembako ke anggota Wahyu Hidayat (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3300000,
+   "hpp": 2706000,
+   "anggota_id": "A007",
+   "uraian": "Penjualan sembako ke anggota Sri Wahyuni (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3450000,
+   "hpp": 2829000,
+   "anggota_id": "A008",
+   "uraian": "Penjualan sembako ke anggota Agus Santoso (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3600000,
+   "hpp": 2952000,
+   "anggota_id": "A009",
+   "uraian": "Penjualan sembako ke anggota Rina Kartika (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3750000,
+   "hpp": 3075000,
+   "anggota_id": "A010",
+   "uraian": "Penjualan sembako ke anggota Darmaji (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 30000000,
+   "hpp": 24600000,
+   "anggota": false,
+   "uraian": "Penjualan sembako ke non-anggota (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "penjualan",
+   "unit": "obat",
+   "jumlah": 2600000,
+   "hpp": 1950000,
+   "anggota": false,
+   "uraian": "Penjualan obat (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "penjualan",
+   "unit": "saprodi",
+   "jumlah": 8200000,
+   "hpp": 7300000,
+   "anggota": true,
+   "uraian": "Penyaluran pupuk dan LPG ke anggota (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "pendapatan_jasa",
+   "unit": "fee",
+   "jumlah": 750000,
+   "uraian": "Fee penyaluran barang bersubsidi (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-03-31",
+   "jenis": "pendapatan_jasa",
+   "unit": "gudang",
+   "jumlah": 600000,
+   "uraian": "Sewa ruang cold storage untuk UMKM ikan"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2400000,
+   "hpp": 1968000,
+   "anggota_id": "A001",
+   "uraian": "Penjualan sembako ke anggota Sumarni (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2550000,
+   "hpp": 2091000,
+   "anggota_id": "A002",
+   "uraian": "Penjualan sembako ke anggota Bambang Riyadi (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2700000,
+   "hpp": 2214000,
+   "anggota_id": "A003",
+   "uraian": "Penjualan sembako ke anggota Siti Aminah (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2850000,
+   "hpp": 2337000,
+   "anggota_id": "A004",
+   "uraian": "Penjualan sembako ke anggota Joko Susilo (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3000000,
+   "hpp": 2460000,
+   "anggota_id": "A005",
+   "uraian": "Penjualan sembako ke anggota Endang Lestari (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3150000,
+   "hpp": 2583000,
+   "anggota_id": "A006",
+   "uraian": "Penjualan sembako ke anggota Wahyu Hidayat (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3300000,
+   "hpp": 2706000,
+   "anggota_id": "A007",
+   "uraian": "Penjualan sembako ke anggota Sri Wahyuni (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3450000,
+   "hpp": 2829000,
+   "anggota_id": "A008",
+   "uraian": "Penjualan sembako ke anggota Agus Santoso (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3600000,
+   "hpp": 2952000,
+   "anggota_id": "A009",
+   "uraian": "Penjualan sembako ke anggota Rina Kartika (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3750000,
+   "hpp": 3075000,
+   "anggota_id": "A010",
+   "uraian": "Penjualan sembako ke anggota Darmaji (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 30000000,
+   "hpp": 24600000,
+   "anggota": false,
+   "uraian": "Penjualan sembako ke non-anggota (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "penjualan",
+   "unit": "obat",
+   "jumlah": 2600000,
+   "hpp": 1950000,
+   "anggota": false,
+   "uraian": "Penjualan obat (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "penjualan",
+   "unit": "saprodi",
+   "jumlah": 8200000,
+   "hpp": 7300000,
+   "anggota": true,
+   "uraian": "Penyaluran pupuk dan LPG ke anggota (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "pendapatan_jasa",
+   "unit": "fee",
+   "jumlah": 750000,
+   "uraian": "Fee penyaluran barang bersubsidi (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "pendapatan_jasa",
+   "unit": "gudang",
+   "jumlah": 600000,
+   "uraian": "Sewa ruang cold storage untuk UMKM ikan"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2400000,
+   "hpp": 1968000,
+   "anggota_id": "A001",
+   "uraian": "Penjualan sembako ke anggota Sumarni (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2550000,
+   "hpp": 2091000,
+   "anggota_id": "A002",
+   "uraian": "Penjualan sembako ke anggota Bambang Riyadi (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2700000,
+   "hpp": 2214000,
+   "anggota_id": "A003",
+   "uraian": "Penjualan sembako ke anggota Siti Aminah (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2850000,
+   "hpp": 2337000,
+   "anggota_id": "A004",
+   "uraian": "Penjualan sembako ke anggota Joko Susilo (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3000000,
+   "hpp": 2460000,
+   "anggota_id": "A005",
+   "uraian": "Penjualan sembako ke anggota Endang Lestari (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3150000,
+   "hpp": 2583000,
+   "anggota_id": "A006",
+   "uraian": "Penjualan sembako ke anggota Wahyu Hidayat (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3300000,
+   "hpp": 2706000,
+   "anggota_id": "A007",
+   "uraian": "Penjualan sembako ke anggota Sri Wahyuni (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3450000,
+   "hpp": 2829000,
+   "anggota_id": "A008",
+   "uraian": "Penjualan sembako ke anggota Agus Santoso (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3600000,
+   "hpp": 2952000,
+   "anggota_id": "A009",
+   "uraian": "Penjualan sembako ke anggota Rina Kartika (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3750000,
+   "hpp": 3075000,
+   "anggota_id": "A010",
+   "uraian": "Penjualan sembako ke anggota Darmaji (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 30000000,
+   "hpp": 24600000,
+   "anggota": false,
+   "uraian": "Penjualan sembako ke non-anggota (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "penjualan",
+   "unit": "obat",
+   "jumlah": 2600000,
+   "hpp": 1950000,
+   "anggota": false,
+   "uraian": "Penjualan obat (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "penjualan",
+   "unit": "saprodi",
+   "jumlah": 8200000,
+   "hpp": 7300000,
+   "anggota": true,
+   "uraian": "Penyaluran pupuk dan LPG ke anggota (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "pendapatan_jasa",
+   "unit": "fee",
+   "jumlah": 750000,
+   "uraian": "Fee penyaluran barang bersubsidi (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-09-30",
+   "jenis": "pendapatan_jasa",
+   "unit": "gudang",
+   "jumlah": 600000,
+   "uraian": "Sewa ruang cold storage untuk UMKM ikan"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2400000,
+   "hpp": 1968000,
+   "anggota_id": "A001",
+   "uraian": "Penjualan sembako ke anggota Sumarni (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2550000,
+   "hpp": 2091000,
+   "anggota_id": "A002",
+   "uraian": "Penjualan sembako ke anggota Bambang Riyadi (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2700000,
+   "hpp": 2214000,
+   "anggota_id": "A003",
+   "uraian": "Penjualan sembako ke anggota Siti Aminah (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 2850000,
+   "hpp": 2337000,
+   "anggota_id": "A004",
+   "uraian": "Penjualan sembako ke anggota Joko Susilo (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3000000,
+   "hpp": 2460000,
+   "anggota_id": "A005",
+   "uraian": "Penjualan sembako ke anggota Endang Lestari (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3150000,
+   "hpp": 2583000,
+   "anggota_id": "A006",
+   "uraian": "Penjualan sembako ke anggota Wahyu Hidayat (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3300000,
+   "hpp": 2706000,
+   "anggota_id": "A007",
+   "uraian": "Penjualan sembako ke anggota Sri Wahyuni (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3450000,
+   "hpp": 2829000,
+   "anggota_id": "A008",
+   "uraian": "Penjualan sembako ke anggota Agus Santoso (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3600000,
+   "hpp": 2952000,
+   "anggota_id": "A009",
+   "uraian": "Penjualan sembako ke anggota Rina Kartika (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 3750000,
+   "hpp": 3075000,
+   "anggota_id": "A010",
+   "uraian": "Penjualan sembako ke anggota Darmaji (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penjualan",
+   "unit": "sembako",
+   "jumlah": 30000000,
+   "hpp": 24600000,
+   "anggota": false,
+   "uraian": "Penjualan sembako ke non-anggota (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penjualan",
+   "unit": "obat",
+   "jumlah": 2600000,
+   "hpp": 1950000,
+   "anggota": false,
+   "uraian": "Penjualan obat (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penjualan",
+   "unit": "saprodi",
+   "jumlah": 8200000,
+   "hpp": 7300000,
+   "anggota": true,
+   "uraian": "Penyaluran pupuk dan LPG ke anggota (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "pendapatan_jasa",
+   "unit": "fee",
+   "jumlah": 750000,
+   "uraian": "Fee penyaluran barang bersubsidi (rekap triwulan)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "pendapatan_jasa",
+   "unit": "gudang",
+   "jumlah": 600000,
+   "uraian": "Sewa ruang cold storage untuk UMKM ikan"
+  },
+  {
+   "tanggal": "2026-04-10",
+   "jenis": "pinjaman_anggota_diberikan",
+   "anggota_id": "A003",
+   "jumlah": 5000000,
+   "biaya_admin": 50000
+  },
+  {
+   "tanggal": "2026-06-10",
+   "jenis": "pinjaman_anggota_diberikan",
+   "anggota_id": "A007",
+   "jumlah": 3000000,
+   "biaya_admin": 30000
+  },
+  {
+   "tanggal": "2026-07-10",
+   "jenis": "angsuran_pinjaman_anggota",
+   "anggota_id": "A003",
+   "pokok": 1250000,
+   "jasa": 150000
+  },
+  {
+   "tanggal": "2026-07-10",
+   "jenis": "angsuran_pinjaman_anggota",
+   "anggota_id": "A007",
+   "pokok": 750000,
+   "jasa": 90000
+  },
+  {
+   "tanggal": "2026-10-10",
+   "jenis": "angsuran_pinjaman_anggota",
+   "anggota_id": "A003",
+   "pokok": 1250000,
+   "jasa": 150000
+  },
+  {
+   "tanggal": "2026-10-10",
+   "jenis": "angsuran_pinjaman_anggota",
+   "anggota_id": "A007",
+   "pokok": 750000,
+   "jasa": 90000
+  },
+  {
+   "tanggal": "2026-01-28",
+   "jenis": "beban",
+   "akun": "6101",
+   "jumlah": 1800000,
+   "uraian": "Gaji pramuniaga gerai"
+  },
+  {
+   "tanggal": "2026-01-28",
+   "jenis": "beban",
+   "akun": "6103",
+   "jumlah": 650000,
+   "uraian": "Listrik gerai, cold storage, dan internet"
+  },
+  {
+   "tanggal": "2026-02-28",
+   "jenis": "beban",
+   "akun": "6101",
+   "jumlah": 1800000,
+   "uraian": "Gaji pramuniaga gerai"
+  },
+  {
+   "tanggal": "2026-02-28",
+   "jenis": "beban",
+   "akun": "6103",
+   "jumlah": 650000,
+   "uraian": "Listrik gerai, cold storage, dan internet"
+  },
+  {
+   "tanggal": "2026-03-28",
+   "jenis": "beban",
+   "akun": "6101",
+   "jumlah": 1800000,
+   "uraian": "Gaji pramuniaga gerai"
+  },
+  {
+   "tanggal": "2026-03-28",
+   "jenis": "beban",
+   "akun": "6103",
+   "jumlah": 650000,
+   "uraian": "Listrik gerai, cold storage, dan internet"
+  },
+  {
+   "tanggal": "2026-04-28",
+   "jenis": "beban",
+   "akun": "6101",
+   "jumlah": 1800000,
+   "uraian": "Gaji pramuniaga gerai"
+  },
+  {
+   "tanggal": "2026-04-28",
+   "jenis": "beban",
+   "akun": "6103",
+   "jumlah": 650000,
+   "uraian": "Listrik gerai, cold storage, dan internet"
+  },
+  {
+   "tanggal": "2026-05-28",
+   "jenis": "beban",
+   "akun": "6101",
+   "jumlah": 1800000,
+   "uraian": "Gaji pramuniaga gerai"
+  },
+  {
+   "tanggal": "2026-05-28",
+   "jenis": "beban",
+   "akun": "6103",
+   "jumlah": 650000,
+   "uraian": "Listrik gerai, cold storage, dan internet"
+  },
+  {
+   "tanggal": "2026-06-28",
+   "jenis": "beban",
+   "akun": "6101",
+   "jumlah": 1800000,
+   "uraian": "Gaji pramuniaga gerai"
+  },
+  {
+   "tanggal": "2026-06-28",
+   "jenis": "beban",
+   "akun": "6103",
+   "jumlah": 650000,
+   "uraian": "Listrik gerai, cold storage, dan internet"
+  },
+  {
+   "tanggal": "2026-07-28",
+   "jenis": "beban",
+   "akun": "6101",
+   "jumlah": 1800000,
+   "uraian": "Gaji pramuniaga gerai"
+  },
+  {
+   "tanggal": "2026-07-28",
+   "jenis": "beban",
+   "akun": "6103",
+   "jumlah": 650000,
+   "uraian": "Listrik gerai, cold storage, dan internet"
+  },
+  {
+   "tanggal": "2026-08-28",
+   "jenis": "beban",
+   "akun": "6101",
+   "jumlah": 1800000,
+   "uraian": "Gaji pramuniaga gerai"
+  },
+  {
+   "tanggal": "2026-08-28",
+   "jenis": "beban",
+   "akun": "6103",
+   "jumlah": 650000,
+   "uraian": "Listrik gerai, cold storage, dan internet"
+  },
+  {
+   "tanggal": "2026-09-28",
+   "jenis": "beban",
+   "akun": "6101",
+   "jumlah": 1800000,
+   "uraian": "Gaji pramuniaga gerai"
+  },
+  {
+   "tanggal": "2026-09-28",
+   "jenis": "beban",
+   "akun": "6103",
+   "jumlah": 650000,
+   "uraian": "Listrik gerai, cold storage, dan internet"
+  },
+  {
+   "tanggal": "2026-10-28",
+   "jenis": "beban",
+   "akun": "6101",
+   "jumlah": 1800000,
+   "uraian": "Gaji pramuniaga gerai"
+  },
+  {
+   "tanggal": "2026-10-28",
+   "jenis": "beban",
+   "akun": "6103",
+   "jumlah": 650000,
+   "uraian": "Listrik gerai, cold storage, dan internet"
+  },
+  {
+   "tanggal": "2026-11-28",
+   "jenis": "beban",
+   "akun": "6101",
+   "jumlah": 1800000,
+   "uraian": "Gaji pramuniaga gerai"
+  },
+  {
+   "tanggal": "2026-11-28",
+   "jenis": "beban",
+   "akun": "6103",
+   "jumlah": 650000,
+   "uraian": "Listrik gerai, cold storage, dan internet"
+  },
+  {
+   "tanggal": "2026-12-28",
+   "jenis": "beban",
+   "akun": "6101",
+   "jumlah": 1800000,
+   "uraian": "Gaji pramuniaga gerai"
+  },
+  {
+   "tanggal": "2026-12-28",
+   "jenis": "beban",
+   "akun": "6103",
+   "jumlah": 650000,
+   "uraian": "Listrik gerai, cold storage, dan internet"
+  },
+  {
+   "tanggal": "2026-12-28",
+   "jenis": "beban",
+   "akun": "6105",
+   "jumlah": 3600000,
+   "uraian": "Biaya angkut barang setahun"
+  },
+  {
+   "tanggal": "2026-02-20",
+   "jenis": "beban",
+   "akun": "6109",
+   "jumlah": 2500000,
+   "uraian": "Konsumsi dan bahan RAT tahun buku 2025"
+  },
+  {
+   "tanggal": "2026-06-15",
+   "jenis": "beban",
+   "akun": "6110",
+   "jumlah": 1500000,
+   "uraian": "Pelatihan pembukuan pengurus"
+  },
+  {
+   "tanggal": "2026-12-28",
+   "jenis": "beban",
+   "akun": "6108",
+   "jumlah": 1200000
+  },
+  {
+   "tanggal": "2026-12-28",
+   "jenis": "beban",
+   "akun": "6102",
+   "jumlah": 3000000,
+   "uraian": "Insentif pengurus dan pengawas sesuai keputusan RAT"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penyusutan",
+   "jumlah": 4900000,
+   "uraian": "Penyusutan inventaris dan mesin (garis lurus)"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "penyisihan_pinjaman",
+   "jumlah": 80000,
+   "uraian": "Cadangan kerugian pinjaman 1% x saldo pinjaman"
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "susut_persediaan",
+   "unit": "sembako",
+   "jumlah": 650000,
+   "uraian": "Barang rusak dan kedaluwarsa hasil stock opname"
+  },
+  {
+   "tanggal": "2026-07-15",
+   "jenis": "angsuran_lpdb",
+   "pokok": 5000000,
+   "jasa": 1250000
+  },
+  {
+   "tanggal": "2026-12-15",
+   "jenis": "angsuran_lpdb",
+   "pokok": 5000000,
+   "jasa": 1250000
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "bayar_jasa_simpanan",
+   "jumlah": 250000,
+   "uraian": "Jasa simpanan sukarela anggota"
+  },
+  {
+   "tanggal": "2026-06-30",
+   "jenis": "setor_bank",
+   "jumlah": 60000000
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "setor_bank",
+   "jumlah": 60000000
+  },
+  {
+   "tanggal": "2026-12-31",
+   "jenis": "pendapatan_bunga_bank",
+   "jumlah": 180000
+  }
+ ]
+}

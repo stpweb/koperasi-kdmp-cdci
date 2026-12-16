@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pembukuan-kdmp-dari-rekap
+expected_outcome: |
+  Workbook Excel laporan keuangan koperasi lengkap (jurnal, neraca saldo, PHU, neraca, arus kas, pembagian SHU, rasio) yang seimbang, simpanan pokok/wajib sebagai ekuitas, PPh final 0,5% dari peredaran bruto, dan ringkasan temuan untuk bendahara.

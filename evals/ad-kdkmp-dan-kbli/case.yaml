@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ad-kdkmp-dan-kbli
+expected_outcome: |
+  Anggaran Dasar lengkap berbab dan berpasal dari templat CDCI dengan data Ngawen, keanggotaan berbasis KTP/domisili, USP hanya anggota, RAT 6 bulan, pengurus maks 5 tahun, dan KBLI 2025 yang benar (47112, 47772, 47763, 64191, 52102), bukan KBLI 2020.
